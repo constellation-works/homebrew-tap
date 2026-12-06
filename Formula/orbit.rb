@@ -1,18 +1,18 @@
 class Orbit < Formula
   desc "Local-first agentic workflow engine for agent-driven software delivery"
   homepage "https://github.com/constellation-works/orbit"
-  version "0.57.0"
+  version "0.58.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/constellation-works/orbit/releases/download/v0.57.0/orbit-aarch64-apple-darwin.tar.gz"
-      sha256 "932d0526e231751c10194f14476ce74f0739981ce2eaf67709ebe731c1c24e45"
+      url "https://github.com/constellation-works/orbit/releases/download/v0.58.0/orbit-aarch64-apple-darwin.tar.gz"
+      sha256 "c17fad07860a806e85aff41a8f6f95fe240385a4428675aba739ef7d3dfad3b4"
     end
 
     on_intel do
-      url "https://github.com/constellation-works/orbit/releases/download/v0.57.0/orbit-x86_64-apple-darwin.tar.gz"
-      sha256 "b8f40df185050f7260a2ac5f76804d220678fd6115a020c4dc9f436df590ece4"
+      url "https://github.com/constellation-works/orbit/releases/download/v0.58.0/orbit-x86_64-apple-darwin.tar.gz"
+      sha256 "8250b376ca049ec8018d4478bdea8fca371be01d42f59b38fa8c3bf66bd67289"
     end
   end
 
